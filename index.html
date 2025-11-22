@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nantha Tech Shopping Cart</title>
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- AOS -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        font-family: "Poppins", sans-serif;
+        scroll-behavior: smooth;
+    }
+
+    nav {
+        box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+
+    #home {
+        background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/E-Commerce_Shopping.jpg/640px-E-Commerce_Shopping.jpg') center/cover no-repeat;
+        height: 100vh;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        text-align: center;
+    }
+    #home h1 { font-size: 3.2rem; text-shadow: 0px 5px 15px rgba(0,0,0,0.6); }
+
+    .section-title {
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+
+    .service-card:hover {
+        transform: scale(1.05);
+        transition: .3s;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    /* Shopping Cart */
+    #cartTable img {
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+    }
+
+    footer {
+        background: #111;
+        color: #ccc;
+        padding: 15px 0;
+        text-align: center;
+        margin-top: 50px;
+    }
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#home">Nantha Tech Shopping Cart</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Home -->
+<section id="home">
+  <div class="container" data-aos="zoom-in">
+    <h1>Welcome to Nantha Tech Shopping</h1>
+    <p class="lead mt-3">Best Tech Products at Best Prices</p>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-5">
+  <div class="container">
+    <h2 class="text-center section-title" data-aos="fade-up">About Us</h2>
+
+    <div class="row mt-4">
+      <div class="col-md-6" data-aos="fade-right">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Modern_Office_Setup.jpg/640px-Modern_Office_Setup.jpg" class="img-fluid rounded shadow">
+      </div>
+      <div class="col-md-6 d-flex align-items-center" data-aos="fade-left">
+        <p>
+          Nantha Tech Shopping Cart is your trusted modern e-commerce platform, providing top-quality gadgets and accessories. Our mission is to deliver fast, reliable, and affordable tech products for customers around the globe.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center section-title" data-aos="fade-up">Our Services</h2>
+
+    <div class="row mt-4">
+
+      <div class="col-md-4 mb-3" data-aos="flip-left">
+        <div class="card service-card p-3 text-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Laptop_vector.svg" height="120" alt="">
+          <h4 class="mt-3">Tech Gadgets</h4>
+          <p>Latest laptops, mobiles, smart devices at competitive prices.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-3" data-aos="flip-left" data-aos-delay="200">
+        <div class="card service-card p-3 text-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Support_icon.png/512px-Support_icon.png" height="120" alt="">
+          <h4 class="mt-3">Customer Support</h4>
+          <p>24×7 support to assist with all your product needs.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-3" data-aos="flip-left" data-aos-delay="400">
+        <div class="card service-card p-3 text-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Delivery_truck_icon.png/512px-Delivery_truck_icon.png" height="120" alt="">
+          <h4 class="mt-3">Fast Delivery</h4>
+          <p>Speedy shipping to ensure your products reach you quickly.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Shop Section -->
+<section id="shop" class="py-5">
+  <div class="container">
+    <h2 class="text-center section-title" data-aos="fade-up">Shop Products</h2>
+
+    <div class="row mt-4">
+
+      <!-- Product 1 -->
+      <div class="col-md-4 mb-4" data-aos="fade-up">
+        <div class="card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/2020_MacBook_Air.png" class="card-img-top">
+          <div class="card-body text-center">
+            <h5>MacBook Air</h5>
+            <p>₹ 98,000</p>
+            <button class="btn btn-dark addToCart" 
+              data-name="MacBook Air" 
+              data-price="98000" 
+              data-img="https://upload.wikimedia.org/wikipedia/commons/3/3a/2020_MacBook_Air.png">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="150">
+        <div class="card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/IPhone_14.png" class="card-img-top">
+          <div class="card-body text-center">
+            <h5>iPhone 14</h5>
+            <p>₹ 74,000</p>
+            <button class="btn btn-dark addToCart" 
+              data-name="iPhone 14" 
+              data-price="74000" 
+              data-img="https://upload.wikimedia.org/wikipedia/commons/3/3e/IPhone_14.png">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Samsung_Galaxy_Watch_Active2.png" class="card-img-top">
+          <div class="card-body text-center">
+            <h5>Galaxy Watch</h5>
+            <p>₹ 19,000</p>
+            <button class="btn btn-dark addToCart" 
+              data-name="Galaxy Watch" 
+              data-price="19000" 
+              data-img="https://upload.wikimedia.org/wikipedia/commons/0/0b/Samsung_Galaxy_Watch_Active2.png">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CART TABLE -->
+    <h3 class="mt-5">Your Cart</h3>
+    <table class="table table-bordered mt-3" id="cartTable">
+      <thead class="table-dark">
+        <tr>
+          <th>Image</th>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center section-title" data-aos="fade-up">Contact Us</h2>
+
+    <div class="row justify-content-center mt-4">
+      <div class="col-md-8">
+        <form action="https://api.web3forms.com/submit" method="POST" class="p-4 bg-white shadow" data-aos="fade-up">
+          <input type="hidden" name="access_key" value="95a95357-f468-4882-98c4-5fedced5e491">
+
+          <div class="mb-3">
+            <label>Name</label>
+            <input type="text" name="name" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label>Email</label>
+            <input type="email" name="email" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label>Message</label>
+            <textarea name="message" rows="4" class="form-control" required></textarea>
+          </div>
+
+          <button class="btn btn-dark w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Nantha Tech Shopping Cart. All Rights Reserved.
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- AOS Init -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+<!-- CART SCRIPT -->
+<script>
+let cart = [];
+
+$(".addToCart").click(function () {
+    let item = {
+        name: $(this).data("name"),
+        price: $(this).data("price"),
+        img: $(this).data("img")
+    };
+
+    cart.push(item);
+    updateCart();
+});
+
+function updateCart() {
+    let table = $("#cartTable tbody");
+    table.html("");
+
+    cart.forEach((item, index) => {
+        table.append(`
+            <tr>
+                <td><img src="${item.img}" /></td>
+                <td>${item.name}</td>
+                <td>₹ ${item.price}</td>
+                <td><button class="btn btn-danger btn-sm" onclick="removeItem(${index})">Remove</button></td>
+            </tr>
+        `);
+    });
+}
+
+function removeItem(i) {
+    cart.splice(i, 1);
+    updateCart();
+}
+</script>
+
+</body>
+</html>
+    Hello, World!
+  </h1>
+</body>
+</html>
